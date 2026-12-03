@@ -271,8 +271,8 @@ async function activate(id) {
 
     root.append(
       h('section', { class: 'hero' },
-        h('h1', {}, 'Indian ', h('em', {}, 'lookup tools'), ''),
-        h('p', { class: 'muted' }, 'Quick, simple tools for Number, Vehicle, Aadhar and family records. Pick a tool to get started.'),
+        h('h1', {}, 'Indian lookup tools', h('em', {}, ''), ''),
+        h('p', { class: 'muted' }, 'Quick, simple tools to Fetch Leaked Number, Vehicle, Aadhar and family records. Pick a tool to get started.'),
         h('div', { class: 'hero-search' }, icon('search'), filter)),
       //demoBanner(),
       h('h2', { class: 'section-title' }, 'Popular Tools'), cards,
