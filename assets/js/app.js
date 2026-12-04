@@ -155,7 +155,7 @@
     var first = company.split(' ')[0], rest = company.slice(first.length);
 
     var menuBtn = h('button', { class: 'icon-btn', type: 'button', 'aria-label': 'Open menu', 'aria-expanded': 'false', 'aria-controls': 'drawer', html: svg('menu') });
-    var brand = h('a', { class: 'brand', href: 'index.html' }, h('span', { class: 'logo' }, company.charAt(0).toUpperCase()), h('span', {}, first, h('em', {}, rest)));
+    var brand = h('a', { class: 'brand', href: 'index.html' }, h('span', { class: 'logo' }, h('img', { src: 'assets/logo.svg', alt: company + ' logo', class: 'brand-logo' })), h('span', {}, first, h('span', {}, rest)));    
     var cmdBtn = h('button', { class: 'search-trigger', type: 'button', 'aria-label': 'Search pages' }, icon('search'), h('span', {}, 'Search tools…'), h('kbd', {}, 'Ctrl K'));
     var themeBtn = h('button', { class: 'icon-btn', type: 'button', 'aria-label': 'Toggle theme' });
     function paintTheme() { themeBtn.innerHTML = document.documentElement.getAttribute('data-theme') === 'dark' ? svg('sun') : svg('moon'); }
@@ -168,7 +168,7 @@
     function link(p) { return h('a', { href: p.href, class: p.href === file ? 'active' : '', 'aria-current': p.href === file ? 'page' : null }, icon(p.icon), p.label); }
     var nav = h('nav', { class: 'nav', 'aria-label': 'Main' }, link(pages[0]), h('div', { class: 'group' }, 'Lookup tools'), toolPages().map(link), h('div', { class: 'group' }, 'More'), otherPages().map(link));
     var drawer = h('aside', { class: 'drawer', id: 'drawer', 'aria-hidden': 'true' },
-      h('div', { class: 'drawer-head' }, h('span', { class: 'brand' }, h('span', { class: 'logo' }, company.charAt(0).toUpperCase()), h('span', {}, first, h('em', {}, rest))), closeBtn), nav);
+      h('div', { class: 'drawer-head' },h('a', { class: 'brand', href: 'index.html' }, h('span', { class: 'logo' }, h('img', { src: 'assets/logo.svg', alt: company + ' logo', class: 'brand-logo' })) , h('span', {}, first, h('span', {}, rest))), closeBtn), nav);
 
     function openDrawer() { drawer.classList.add('open'); scrim.classList.add('show'); drawer.setAttribute('aria-hidden', 'false'); menuBtn.setAttribute('aria-expanded', 'true'); document.body.classList.add('no-scroll'); var f = drawer.querySelector('a'); if (f) f.focus(); }
     function closeDrawer() { drawer.classList.remove('open'); scrim.classList.remove('show'); drawer.setAttribute('aria-hidden', 'true'); menuBtn.setAttribute('aria-expanded', 'false'); document.body.classList.remove('no-scroll'); }
@@ -271,8 +271,8 @@ async function activate(id) {
 
     root.append(
       h('section', { class: 'hero' },
-        h('h1', {}, 'Indian ', h('em', {}, 'lookup tools'), ''),
-        h('p', { class: 'muted' }, 'Quick, simple tools for Number, Vehicle, Aadhar and family records. Pick a tool to get started.'),
+        h('h1', {}, 'Indian Leaked Intel Lookup', h('em', {}, ''), ''),
+        h('p', { class: 'muted' }, 'Quick, simple tools to Fetch Leaked Number, Vehicle, Aadhar and family records. Pick a tool to get started.'),
         h('div', { class: 'hero-search' }, icon('search'), filter)),
       //demoBanner(),
       h('h2', { class: 'section-title' }, 'Popular Tools'), cards,
@@ -365,7 +365,7 @@ async function activate(id) {
 
     async function run(q) {
       msg.innerHTML = '';
-      if (!QUERY_RE.test(q)) { msg.append(h('div', { class: 'alert error' }, 'Enter a valid value (letters, numbers, spaces, - _ / only).')); return; }
+      if (!QUERY_RE.test(q)) { msg.append(h('div', { class: 'alert error' }, 'Enter a valid value For Phone number 10 Digit Number')); return; }
       var my = ++counter;
       setBusy(btn, true);
       show(h('div', { class: 'result-card loading-card' }, h('span', { class: 'spinner' }), 'Searching…'));
