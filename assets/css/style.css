@@ -30,13 +30,18 @@ svg.ico{width:1.2em;height:1.2em;fill:none;stroke:currentColor;stroke-width:1.8;
 .icon-btn{display:inline-grid;place-items:center;width:42px;height:42px;flex:none;border-radius:10px;border:1px solid var(--border);background:var(--surface);color:var(--text);cursor:pointer}
 .icon-btn:hover{border-color:var(--primary);color:var(--primary)}
 .brand{display:inline-flex;align-items:center;gap:10px;font-weight:800;font-size:19px;color:var(--text);text-decoration:none;white-space:nowrap}
-.brand .logo{width:32px;height:32px;border-radius:9px;background:var(--grad);display:grid;place-items:center;color:#fff;font-size:16px}
-.brand em{font-style:normal;color:var(--primary)}
+.brand .logo{width:45px;height:45px;border-radius:9px;}
+/* .brand em{font-style:normal;color:var(--primary)} */
 .search-trigger{flex:1;min-width:0;max-width:440px;margin-left:auto;display:flex;align-items:center;gap:10px;height:42px;padding:0 12px;border-radius:10px;border:1px solid var(--border);background:var(--bg);color:var(--muted);cursor:pointer;font:inherit;text-align:left}
 .search-trigger:hover{border-color:var(--primary)}
 .search-trigger span{flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 kbd{font:12px/1 ui-monospace,Menlo,Consolas,monospace;padding:4px 6px;border-radius:6px;border:1px solid var(--border);background:var(--surface);color:var(--muted)}
-
+.brand-logo {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+}
 /* buttons */
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:46px;padding:0 20px;border-radius:10px;border:1px solid var(--border);background:var(--surface);color:var(--text);font:inherit;font-weight:600;text-decoration:none;cursor:pointer;transition:transform .12s,box-shadow .12s,border-color .12s}
 .btn:hover{border-color:var(--primary)}
@@ -83,7 +88,7 @@ kbd{font:12px/1 ui-monospace,Menlo,Consolas,monospace;padding:4px 6px;border-rad
 .tool-card{display:flex;flex-direction:column;gap:10px;padding:22px;border-radius:var(--radius);border:1px solid var(--border);background:var(--surface);color:inherit;text-decoration:none;transition:transform .15s,border-color .15s,box-shadow .15s}
 .tool-card:hover{transform:translateY(-3px);border-color:var(--primary);box-shadow:var(--shadow)}
 .tool-card .go{margin-top:auto;color:var(--primary);font-weight:600}
-.badge-ico{width:50px;height:50px;border-radius:14px;display:grid;place-items:center;background:var(--grad);color:#fff;flex:none}
+.badge-ico{width:50px;height:50px;border-radius:14px;display:grid;place-items:center;background:var(--accent-soft);color:var(--primary);flex:none}
 .badge-ico svg.ico{width:26px;height:26px}
 .tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}
 .tile{display:flex;align-items:center;gap:12px;padding:13px 15px;border-radius:12px;border:1px solid var(--border);background:var(--surface);color:var(--text);text-decoration:none;font-weight:600}
