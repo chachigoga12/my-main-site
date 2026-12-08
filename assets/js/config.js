@@ -1,7 +1,7 @@
 window.APP_CONFIG = {
   COMPANY_NAME: 'FindNumberInfo',
   DEMO_MODE: false,
-  API_BASE: 'https://main-req-api.onrender.com',
+  API_BASE: 'https://api.findnumberinfo.com',
   API_KEY: '',            // optional: sent as "X-API-Key" header if not empty
 
   ENDPOINTS: {
